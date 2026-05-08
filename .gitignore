@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Secrets — never commit these
+.env
+*.env
+.env.*
+!.env.example
+
+# Ollama / model cache
+*.gguf
+*.bin
+
+# CrewAI output files (generated at runtime)
+resources/drafts/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+crew_log_*.txt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# pyproject build
+*.toml.bak
